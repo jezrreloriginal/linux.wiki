@@ -34,8 +34,8 @@ rusuário.
 -exemplo- `is` 
 <br></br>
 
-*Para copia arquivos: `cp.`<br></br>
-exemplo-` cp.`
+*Para copia arquivos: `cp.` (nome do arquivo) <br></br>
+exemplo-` cp.` `pasta_teste`
 <br></br>
 
 *Para criar uma pasta:` mkdir` nome da da pasta<br></br>
