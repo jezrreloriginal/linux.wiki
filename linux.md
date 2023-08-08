@@ -1,3 +1,49 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Finstitutopropague.org%2Ftecnologia-e-dados%2Fhackers-intensificam-ataques-em-defi-entenda-os-riscos-do-setor%2F&psig=AOvVaw1MJRA-sbWXZNr3UPqNaEPz&ust=1691604559813000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCLC_q5nUzYADFQAAAAAdAAAAABAJ)
+![](https://as1.ftcdn.net/v2/jpg/05/56/29/10/1000_F_556291020_q2ieMiOCKYbtoLITrnt7qcSL1LJYyWrU.jpg)
+
+
+<br></br>
+
+
+# Codigos Linux
+
+<br></br>
+
+* 
+
+[](https://as1.ftcdn.net/v2/jpg/05/56/29/10/1000_F_556291020_q2ieMiOCKYbtoLITrnt7qcSL1LJYyWrU.jpg)
+
+
+<br></br>
+
+
+# Codigos Linux
+
+<br></br>
+rusuário.
+
+
+*Para entrar em uma pasta: cd nome_da_pasta
+-exemplo- cd pasta_teste.
+<br></br>
+
+*Para sair de uma pasta voltando para a pasta home: cd
+-exemplo- cd 
+<br></br>
+
+*Para visualizar o conteúdo da pasta: ls
+-exemplo- `is` 
+<br></br>
+
+*Para copia arquivos: `cp.`<br></br>
+exemplo-` cp.`
+<br></br>
+
+*Para criar uma pasta:` mkdir` nome da da pasta<br></br>
+-exemplo-` mkdir pasta_teste `
+  <br></br>
+
+*Para mover uma pasta :` mv` (nome do arquivo e do diretório para onde deseja mover a pasta)<br></br>
+-exemplo- `mv arquivo_teste /pasta_teste`
+<br></br>
 
 
